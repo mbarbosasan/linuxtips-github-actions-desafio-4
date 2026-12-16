@@ -29,8 +29,8 @@ jobs:
           echo "${{github.repository}}"
           IMAGE=ghcr.io/mbarbosasan/aplicacao:${IMAGE_TAG}
           docker pull "$IMAGE"
-          docker run -e nome_do_aluno=${{vars.nome_aluno}} \
+          docker run -e NOME_ALUNO=${{vars.nome_aluno}} \
             -d \
-            --rm $IMAGE \
-            curl http://localhost:3000/ 
+            --rm $IMAGE 
+            curl http://localhost:3000/
              
