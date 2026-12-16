@@ -34,7 +34,7 @@ jobs:
             -p 3000:3000 \
             --rm $IMAGE 
 
-            sleep 5 
-            
+            sleep 3 
+
             curl http://localhost:3000/
              
