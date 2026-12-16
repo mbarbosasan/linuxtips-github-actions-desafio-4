@@ -26,7 +26,7 @@ jobs:
         env: 
           IMAGE_TAG: ${{ github.event.workflow_run.head_sha}}
         run: |  
-          IMAGE=ghcr.io/${{ github.repository}}/aplicacao:${IMAGE_TAG}
+          IMAGE=ghcr.io/${{ github.repository}}/mbarbosasan/aplicacao:${IMAGE_TAG}
           docker pull "$IMAGE"
           docker run -e nome_do_aluno=${{vars.nome_aluno}} \
             -d \
