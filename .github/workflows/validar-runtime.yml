@@ -31,6 +31,7 @@ jobs:
           docker pull "$IMAGE"
           docker run -e NOME_ALUNO=${{vars.nome_aluno}} \
             -d \
+            -p 3000:3000 \
             --rm $IMAGE 
             curl http://localhost:3000/
              
